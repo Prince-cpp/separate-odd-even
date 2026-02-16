@@ -6,11 +6,7 @@ void sepOddAndEven(const std::vector<int>& vec, std::vector<int>& oddvec,
   for (const auto& i : vec) {
     if ((i % 2) == 0) {
       evenvec.push_back(i);
-    }
-  }
-
-  for (const auto& i : vec) {
-    if ((i % 2) == 1) {
+    } if ((i % 2) == 1) {
       oddvec.push_back(i);
     }
   }
